@@ -1,0 +1,37 @@
+# MATLAB autosave and backup files
+*.asv
+*.m~
+
+# Compiled MEX files
+*.mex*
+*.mexa64
+*.mexmaci64
+*.mexw64
+
+# Simulink generated files
+slprj/
+*.slxc
+codegen/
+work/
+
+# MATLAB preferences
+.matlab/
+
+# Output folders (generated at runtime by setup_project.m)
+output/
+results/
+figures/
+plots/
+
+# Large data files — commit only intentional .mat files (e.g. pre-trained agents)
+# Uncomment the line below if you want to exclude ALL .mat files:
+# *.mat
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor
+.vscode/
+.idea/
